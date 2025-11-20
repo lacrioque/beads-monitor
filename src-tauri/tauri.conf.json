@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schema.tauri.app/config/2.0.0",
+  "productName": "Beads Monitor",
+  "version": "0.1.0",
+  "identifier": "com.beads.monitor",
+  "build": {
+    "beforeDevCommand": "bun vite dev",
+    "beforeBuildCommand": "bun vite build",
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../build"
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Beads Monitor",
+        "width": 1200,
+        "height": 800,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}
